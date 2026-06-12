@@ -1,0 +1,26 @@
+---
+const { items, headed = true, eyebrow, title } = Astro.props;
+---
+<section class="section section--white" id="faq">
+  <div class="container faq">
+    {headed && (
+      <div class="section-head reveal">
+        <span class="eyebrow">{eyebrow ?? 'Questions, answered straight'}</span>
+        <h2 class="h-lg">{title ?? 'FAQ'}</h2>
+      </div>
+    )}
+    <div class="acc reveal">
+      {items.map((item, i) => (
+        <div class={`acc__item${i === 0 ? ' open' : ''}`}>
+          <button class="acc__btn" type="button" aria-expanded={i === 0 ? 'true' : 'false'}>
+            {item.q}
+            <i data-lucide="chevron-down" aria-hidden="true"></i>
+          </button>
+          <div class="acc__panel">
+            <div class="acc__panel-inner">{item.a}</div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

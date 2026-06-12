@@ -1,0 +1,154 @@
+---
+import Base from '../layouts/Base.astro';
+import ConfidenceBar from '../components/ConfidenceBar.astro';
+import Media from '../components/Media.astro';
+import Estimator from '../components/Estimator.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import home from '../data/home.json';
+import faq from '../data/faq.json';
+
+const { hero, confidence, problem, services, why, testimonials, finalCta, seo } = home;
+---
+<Base title={seo.title} description={seo.description}>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="reveal">
+        <span class="badge badge--steel-solid"><span class="dot"></span>{hero.badge}</span>
+        <h1 class="h-xl">{hero.headlineLead}<br /><span class="accent">{hero.headlineAccent}</span> {hero.headlineTail}</h1>
+        <p class="hero__sub">{hero.sub}</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="/#quote">{hero.primaryCta} <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn--onarmor btn--lg" href="/#how-it-works"><i data-lucide="play" aria-hidden="true"></i> {hero.secondaryCta}</a>
+        </div>
+      </div>
+      <div class="hero__figure"><img class="hero__img" src={hero.image} alt={hero.imageCaption} /></div>
+    </div>
+  </section>
+
+  <ConfidenceBar items={confidence} />
+
+  <!-- The Problem -->
+  <section class="section section--white">
+    <div class="container split split--media-left">
+      <Media src={problem.image} caption={problem.imageCaption} variant="wide" style="aspect-ratio:5/4" />
+      <div class="reveal">
+        <span class="eyebrow">{problem.eyebrow}</span>
+        <h2 class="h-lg">{problem.title}</h2>
+        {problem.body.map((p, i) => <p class={i === 0 ? 'lead' : ''}>{p}</p>)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section section--sunken" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">{services.eyebrow}</span>
+        <h2 class="h-lg">{services.title}</h2>
+      </div>
+      <div class="grid-4">
+        {services.items.map((s, i) => (
+          <article class={`card card--lift reveal${i === 0 ? ' card--accent' : ''}`}>
+            <div class="card__icon"><i data-lucide={s.icon} aria-hidden="true"></i></div>
+            <h3>{s.title}</h3>
+            <p>{s.body}</p>
+          </article>
+        ))}
+      </div>
+      <div class="center" style="margin-top:36px">
+        <a class="btn btn--secondary" href="/#services">{services.ctaLabel}</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="reveal">
+        <span class="eyebrow">{why.eyebrow}</span>
+        <h2 class="h-lg" style="max-width:640px">{why.title}</h2>
+      </div>
+      <div class="grid-2" style="margin-top:40px">
+        {why.items.map((w) => (
+          <div class="why__item reveal">
+            <div class="why__icon"><i data-lucide={w.icon} aria-hidden="true"></i></div>
+            <div><h3>{w.title}</h3><p>{w.body}</p></div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section section--sunken" id="how-it-works">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">How it works</span>
+        <h2 class="h-lg">Four steps to a system that won't freeze.</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><div class="step__top"><div class="step__icon"><i data-lucide="phone-call" aria-hidden="true"></i></div><span class="step__num">01</span></div><h3>Tell us about your property</h3><p>Reach out with the basics — location, type of heating system, what you're protecting. We give you a free, no-pressure quote.</p></div>
+        <div class="step reveal"><div class="step__top"><div class="step__icon"><i data-lucide="search" aria-hidden="true"></i></div><span class="step__num">02</span></div><h3>We assess the system</h3><p>We figure out your system volume, check the current condition, and recommend the right glycol concentration for your level of freeze risk.</p></div>
+        <div class="step reveal"><div class="step__top"><div class="step__icon"><i data-lucide="wrench" aria-hidden="true"></i></div><span class="step__num">03</span></div><h3>We do the work</h3><p>A flush and fill, a fresh glycol charge, or a top-off — whatever your system needs. We test the final mix with a refractometer so the protection is verified, not estimated.</p></div>
+        <div class="step reveal"><div class="step__top"><div class="step__icon"><i data-lucide="shield-check" aria-hidden="true"></i></div><span class="step__num">04</span></div><h3>You stop worrying</h3><p>Your system is protected, and we'll remind you when it's time for a check so it stays that way.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <Estimator />
+
+  <!-- Service area teaser -->
+  <section class="section area">
+    <div class="container split">
+      <div class="reveal">
+        <span class="eyebrow">Service area</span>
+        <h2 class="h-lg">Based in Connecticut. Serving the Northeast.</h2>
+        <p style="color:var(--ice-200); font-size:16.5px; max-width:480px">
+          Shoreline vacation homes, properties up in the hills, rental portfolios in the city. If your pipes can freeze, we can get there.
+        </p>
+        <div style="margin-top:26px"><a class="btn btn--primary" href="/service-area">Check Your Area <i data-lucide="arrow-right" aria-hidden="true"></i></a></div>
+      </div>
+      <Media src="/assets/images/service-area-map.jpg" caption="Stylized topographic map — CT & the Northeast, amber home pin" variant="wide" style="aspect-ratio:4/3; border-color:var(--steel-700)" />
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section section--white" id="about">
+    <div class="container split">
+      <div class="reveal">
+        <span class="eyebrow">About</span>
+        <h2 class="h-lg" style="max-width:560px; margin-bottom:20px">We got into this because frozen pipes are preventable.</h2>
+        <p class="lead">Every winter, homeowners and property managers across the Northeast deal with the same nightmare. A heating system goes down while nobody's around, the lines freeze, and a pipe bursts. The damage is brutal and the repair bill is worse — and almost every time, it could have been avoided with the right freeze protection in place.</p>
+        <p>That's the whole reason Baseboard Armor exists. We focus on one thing and do it well: protecting hydronic heating systems against the freeze. Baseboard, radiant, panel radiators, snowmelt loops. We use non-toxic propylene glycol, we measure everything with proper equipment, and we treat your system like we'd treat our own.</p>
+        <p>We're local to Connecticut and we cover the surrounding states, because cold weather doesn't stop at the border. No call centers. No bait-and-switch quotes. Just freeze protection done right.</p>
+      </div>
+      <Media src="/assets/images/shoreline-cottage-winter.jpg" caption="Connecticut shoreline cottage closed up for winter" variant="wide" style="aspect-ratio:4/3" />
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section--sunken">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">{testimonials.eyebrow}</span>
+        <h2 class="h-lg">{testimonials.title}</h2>
+      </div>
+      <div class="quotes">
+        {testimonials.items.map((q) => (
+          <figure class="quote reveal">
+            <div class="quote__stars" aria-label={q.stars + ' out of 5 stars'}>{'\u2605'.repeat(q.stars)}</div>
+            <blockquote><p>&ldquo;{q.quote}&rdquo;</p></blockquote>
+            <figcaption class="quote__by">{q.by}</figcaption>
+          </figure>
+        ))}
+      </div>
+      <p class="placeholder-note">{testimonials.note}</p>
+    </div>
+  </section>
+
+  <FaqAccordion items={faq.items.slice(0, 5)} />
+
+  <QuoteForm finalCta={finalCta} />
+</Base>

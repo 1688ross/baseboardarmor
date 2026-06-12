@@ -1,0 +1,28 @@
+---
+import global from '../data/global.json';
+const { nav, contact, primaryCtaLabel, brand } = global;
+const path = Astro.url.pathname;
+---
+<header class="site-header" data-header>
+  <div class="container nav">
+    <a class="brand" href="/" aria-label={brand.name + ' home'}>
+      <img class="brand__logo" src="/assets/logo/baseboard-armor-lockup-h.png" alt={brand.name} width="205" height="68" />
+    </a>
+
+    <ul class="nav__links">
+      {nav.map((item) => (
+        <li><a href={item.href} aria-current={path === item.href ? 'page' : undefined}>{item.label}</a></li>
+      ))}
+    </ul>
+
+    <div class="nav__cta">
+      <a class="nav__phone" href={contact.phoneHref}>
+        <i data-lucide="phone" aria-hidden="true"></i>{contact.phone}
+      </a>
+      <a class="btn btn--primary btn--sm" href="/#quote">{primaryCtaLabel}</a>
+      <button class="nav__toggle" type="button" data-nav-toggle aria-label="Menu" aria-expanded="false">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>

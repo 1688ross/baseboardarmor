@@ -1,0 +1,21 @@
+{
+  "seo": {
+    "title": "Heating Freeze Protection in CT, MA, RI & NY | Baseboard Armor",
+    "description": "Based in Connecticut, serving the Northeast. Glycol freeze protection for vacation homes, rentals, and any property at risk of frozen pipes."
+  },
+  "hero": {
+    "eyebrow": "Service area",
+    "title": "Connecticut and beyond.",
+    "intro": "Baseboard Armor is based in Connecticut and serves properties throughout the state and into the surrounding region."
+  },
+  "states": [
+    { "name": "Connecticut", "blurb": "Statewide. Shoreline to the hills, cities to the countryside." },
+    { "name": "Massachusetts", "blurb": "Western and southern Massachusetts and on toward the coast." },
+    { "name": "Rhode Island", "blurb": "Statewide coverage for hydronic and baseboard systems." },
+    { "name": "New York", "blurb": "Eastern New York and the areas within our range." }
+  ],
+  "mapCaption": "Stylized topographic map — CT & the Northeast, amber home pin",
+  "mapImage": "/assets/images/service-area-map.jpg",
+  "note": "Not sure if you're in our zone? Just ask. If we can't reach you, we'll point you toward someone who can.",
+  "ctaLabel": "Check Your Area"
+}

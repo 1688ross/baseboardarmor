@@ -1,0 +1,11 @@
+---
+const { title = "Don't wait for the burst.", sub, ctaLabel = 'Get a Free Quote' } = Astro.props;
+---
+<section class="section cta">
+  <div class="container center reveal" style="max-width:720px">
+    <span class="eyebrow">The last line of defense</span>
+    <h2 style="margin-bottom:16px">{title}</h2>
+    {sub && <p class="cta__sub" style="margin:0 auto 26px">{sub}</p>}
+    <a class="btn btn--primary btn--lg" href="/#quote">{ctaLabel} <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+  </div>
+</section>

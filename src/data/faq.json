@@ -1,0 +1,20 @@
+{
+  "seo": {
+    "title": "FAQ | Baseboard Armor",
+    "description": "Common questions about glycol antifreeze, heating efficiency, service intervals, and freeze protection for hydronic heating systems."
+  },
+  "hero": {
+    "eyebrow": "Questions, answered straight",
+    "title": "Frequently asked questions."
+  },
+  "items": [
+    { "q": "What kind of antifreeze do you use?", "a": "Propylene glycol — the non-toxic, food-grade-safe type made for heating systems. We never use automotive antifreeze (ethylene glycol), which is toxic and not appropriate for systems near drinking water." },
+    { "q": "Will glycol hurt my heating efficiency?", "a": "A correctly mixed system loses a small amount of heat transfer compared to plain water, which is exactly why concentration matters. We mix only as strong as your freeze risk requires, so you get the protection you need without giving up performance you don't have to." },
+    { "q": "How often does glycol need to be serviced?", "a": "Plan on a concentration and pH check every year or two. Freeze protection weakens and corrosion inhibitors deplete over time, so periodic testing keeps everything working as it should." },
+    { "q": "Can you add glycol to my existing system?", "a": "Yes — it's one of the most common jobs we do. We calculate your system volume, drain what's needed, and charge it with the right mix." },
+    { "q": "My system is old and probably dirty. Can you still do it?", "a": "That's exactly what a flush and fill is for. We clean out the sludge and corrosion first, then refill with fresh glycol and an inhibitor package." },
+    { "q": "Do you cover my area?", "a": "We serve all of Connecticut plus Massachusetts, Rhode Island, and eastern New York. If you're nearby, reach out and we'll confirm." },
+    { "q": "I have a vacation home that sits empty all winter. Is this what I need?", "a": "Almost certainly. Empty homes are the highest freeze risk, because nobody's there if the heat fails. Glycol is the standard protection for exactly this situation." },
+    { "q": "Is it worth the cost?", "a": "One burst pipe can cause many thousands of dollars in water damage, plus the headache of repairs and displacement. Freeze protection is a small fraction of that — and it works every time the heat goes out." }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "seo": {
+    "title": "About | Baseboard Armor",
+    "description": "We focus on one thing and do it well: protecting hydronic heating systems against the freeze across Connecticut and the Northeast."
+  },
+  "hero": {
+    "eyebrow": "About",
+    "title": "We got into this because frozen pipes are preventable."
+  },
+  "body": [
+    "Every winter, homeowners and property managers across the Northeast deal with the same nightmare. A heating system goes down while nobody's around, the lines freeze, and a pipe bursts. The damage is brutal and the repair bill is worse. And almost every time, it could have been avoided with the right freeze protection in place.",
+    "That's the whole reason Baseboard Armor exists.",
+    "We focus on one thing and do it well: protecting hydronic heating systems against the freeze. Baseboard, radiant, panel radiators, snowmelt loops. We use non-toxic propylene glycol, we measure everything with proper equipment, and we treat your system like we'd treat our own.",
+    "We're local to Connecticut and we cover the surrounding states, because cold weather doesn't stop at the border. A shoreline cottage that sits empty all winter, a multi-unit rental, a brand-new radiant install — we make sure the fluid in your pipes can take the cold.",
+    "No call centers. No bait-and-switch quotes. Just freeze protection done right."
+  ],
+  "image": "/assets/images/shoreline-cottage-winter.jpg",
+  "imageCaption": "Connecticut shoreline cottage closed up for winter",
+  "ctaLabel": "Get a Free Quote"
+}

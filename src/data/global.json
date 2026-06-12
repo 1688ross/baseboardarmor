@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "name": "Baseboard Armor",
+    "tagline": "Frozen pipes don't stand a chance.",
+    "closer": "The last line of defense against the freeze."
+  },
+  "contact": {
+    "phone": "860.371.8488",
+    "phoneHref": "tel:8603718488",
+    "email": "ngomppermain@gmail.com",
+    "website": "baseboardarmor.com",
+    "bookingLink": "[BOOKING_LINK]"
+  },
+  "serviceAreaShort": "CT · MA · RI · NY",
+  "states": ["Connecticut", "Massachusetts", "Rhode Island", "New York"],
+  "nav": [
+    { "label": "Services", "href": "/#services" },
+    { "label": "How It Works", "href": "/#how-it-works" },
+    { "label": "Service Area", "href": "/service-area" },
+    { "label": "FAQ", "href": "/#faq" }
+  ],
+  "primaryCtaLabel": "Get a Free Quote",
+  "banner": {
+    "enabled": true,
+    "text": "Booking pre-winter freeze protection now — spots are limited."
+  }
+}

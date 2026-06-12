@@ -1,0 +1,6 @@
+---
+// Inline Lucide placeholder. The CDN script in Base.astro swaps
+// every [data-lucide] for an <svg>; parent CSS sizes it.
+const { name } = Astro.props;
+---
+<i data-lucide={name} aria-hidden="true"></i>

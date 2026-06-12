@@ -1,0 +1,17 @@
+{
+  "seo": {
+    "title": "How It Works | Baseboard Armor",
+    "description": "Four steps to a hydronic heating system that won't freeze: tell us about your property, we assess, we do the work, you stop worrying."
+  },
+  "hero": {
+    "eyebrow": "How it works",
+    "title": "Four steps to a system that won't freeze."
+  },
+  "steps": [
+    { "icon": "phone-call", "title": "Tell us about your property", "body": "Reach out with the basics — location, type of heating system, what you're protecting. We give you a free, no-pressure quote." },
+    { "icon": "search", "title": "We assess the system", "body": "We figure out your system volume, check the current condition, and recommend the right glycol concentration for your level of freeze risk." },
+    { "icon": "wrench", "title": "We do the work", "body": "A flush and fill, a fresh glycol charge, or a top-off — whatever your system needs. We test the final mix with a refractometer so the protection is verified, not estimated." },
+    { "icon": "shield-check", "title": "You stop worrying", "body": "Your system is protected, and we'll remind you when it's time for a check so it stays that way." }
+  ],
+  "ctaLabel": "Start With a Free Quote"
+}
