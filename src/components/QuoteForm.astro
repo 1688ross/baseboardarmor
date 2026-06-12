@@ -1,0 +1,118 @@
+---
+// Multi-step quote form. Behaviour in /scripts/site.js (data-quote-form).
+import global from '../data/global.json';
+const { finalCta } = Astro.props;
+const { contact } = global;
+---
+<section class="section cta" id="quote">
+  <div class="container cta__grid">
+    <div class="reveal">
+      <span class="eyebrow">{finalCta.eyebrow}</span>
+      <h2 set:html={finalCta.title.replace('burst', '<span class="flow-end">burst</span>')}></h2>
+      <p class="cta__sub">{finalCta.sub}</p>
+      <div class="alert alert--success" style="max-width:440px; background:rgba(46,139,111,.16); color:var(--ice-100)">
+        <i data-lucide="shield-check" aria-hidden="true"></i>
+        <div>
+          <div class="alert__title" style="color:var(--flame-400)">{finalCta.reversalTitle}</div>
+          <p>{finalCta.reversalBody}</p>
+        </div>
+      </div>
+      <p class="mono" style="color:var(--steel-300); font-size:13px; margin-top:22px">
+        Prefer to talk? <a href={contact.phoneHref} style="color:var(--flame-400)">{contact.phone}</a>
+      </p>
+    </div>
+
+    <div class="quote-form reveal" data-quote-form>
+      <div data-form-body>
+        <div class="steps-bar">
+          <div class="done"><div class="bar"></div><div class="lbl">1. Property</div></div>
+          <div><div class="bar"></div><div class="lbl">2. System</div></div>
+          <div><div class="bar"></div><div class="lbl">3. Contact</div></div>
+        </div>
+
+        <!-- Step 1 -->
+        <div class="step-panel active" data-step="0">
+          <div>
+            <div class="field-label">What are we protecting?</div>
+            <div class="choice-grid">
+              <button type="button" class="choice" data-field="propType" data-val="Primary home" aria-pressed="false">Primary home</button>
+              <button type="button" class="choice" data-field="propType" data-val="Vacation home" aria-pressed="false">Vacation home</button>
+              <button type="button" class="choice" data-field="propType" data-val="Rental property" aria-pressed="false">Rental property</button>
+              <button type="button" class="choice" data-field="propType" data-val="Multi-unit / portfolio" aria-pressed="false">Multi-unit / portfolio</button>
+            </div>
+            <span class="err" data-choice-err="propType" style="display:none; color:var(--danger); font-size:12.5px; margin-top:6px">Pick one to continue.</span>
+          </div>
+          <div class="field" data-field-wrap="zip">
+            <label for="qf-zip">ZIP code</label>
+            <div class="input-wrap"><i data-lucide="map-pin" aria-hidden="true"></i>
+              <input id="qf-zip" type="text" inputmode="numeric" placeholder="06371" data-bind="zip" autocomplete="postal-code" />
+            </div>
+            <span class="err">Enter a 5-digit ZIP.</span>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-panel" data-step="1">
+          <div>
+            <div class="field-label">Heating system type</div>
+            <div class="choice-grid">
+              <button type="button" class="choice" data-field="system" data-val="Baseboard" aria-pressed="false">Baseboard</button>
+              <button type="button" class="choice" data-field="system" data-val="Radiant floor" aria-pressed="false">Radiant floor</button>
+              <button type="button" class="choice" data-field="system" data-val="Panel radiators" aria-pressed="false">Panel radiators</button>
+              <button type="button" class="choice" data-field="system" data-val="Not sure" aria-pressed="false">Not sure</button>
+            </div>
+            <span class="err" data-choice-err="system" style="display:none; color:var(--danger); font-size:12.5px; margin-top:6px">Pick one to continue.</span>
+          </div>
+          <div>
+            <div class="field-label">Ever left empty in winter?</div>
+            <div class="choice-grid">
+              <button type="button" class="choice" data-field="emptyWinter" data-val="Yes — often" aria-pressed="false">Yes — often</button>
+              <button type="button" class="choice" data-field="emptyWinter" data-val="Sometimes" aria-pressed="false">Sometimes</button>
+              <button type="button" class="choice" data-field="emptyWinter" data-val="Rarely" aria-pressed="false">Rarely</button>
+              <button type="button" class="choice" data-field="emptyWinter" data-val="Never" aria-pressed="false">Never</button>
+            </div>
+            <span class="err" data-choice-err="emptyWinter" style="display:none; color:var(--danger); font-size:12.5px; margin-top:6px">Answer to continue.</span>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-panel" data-step="2">
+          <div class="field" data-field-wrap="name">
+            <label for="qf-name">Full name</label>
+            <div class="input-wrap"><i data-lucide="user" aria-hidden="true"></i>
+              <input id="qf-name" type="text" placeholder="Jordan Rivera" data-bind="name" autocomplete="name" />
+            </div>
+            <span class="err">Required.</span>
+          </div>
+          <div class="field" data-field-wrap="phone">
+            <label for="qf-phone">Phone</label>
+            <div class="input-wrap"><i data-lucide="phone" aria-hidden="true"></i>
+              <input id="qf-phone" type="tel" placeholder="860 555 0140" data-bind="phone" autocomplete="tel" />
+            </div>
+            <span class="err">Enter a valid phone.</span>
+          </div>
+          <div class="field" data-field-wrap="email">
+            <label for="qf-email">Email</label>
+            <div class="input-wrap"><i data-lucide="mail" aria-hidden="true"></i>
+              <input id="qf-email" type="email" placeholder="you@email.com" data-bind="email" autocomplete="email" />
+            </div>
+            <span class="err">Enter a valid email.</span>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" class="btn btn--outline" data-back><i data-lucide="arrow-left" aria-hidden="true"></i> Back</button>
+          <span class="spacer"></span>
+          <button type="button" class="btn btn--primary" data-next>Continue <i data-lucide="arrow-right" aria-hidden="true"></i></button>
+        </div>
+      </div>
+
+      <div class="quote-done">
+        <div class="quote-done__check"><i data-lucide="check" aria-hidden="true"></i></div>
+        <h3 style="font-size:24px; margin:0 0 8px">You're on the list, <span data-done-name>friend</span>.</h3>
+        <p style="max-width:380px; margin:0 auto 8px">We'll reach out within one business day with a straight answer on what your <span data-done-system>heating</span> system needs.</p>
+        <p class="mono" style="font-size:12.5px; color:var(--text-muted)">No upsell · no pressure</p>
+      </div>
+    </div>
+  </div>
+</section>

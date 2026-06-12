@@ -1,0 +1,71 @@
+{
+  "seo": {
+    "title": "Hydronic Heating Freeze Protection | Baseboard Armor | CT, MA, RI, NY",
+    "description": "Protect your baseboard and radiant heating from frozen pipes. Baseboard Armor provides professional glycol antifreeze service across Connecticut and the surrounding states. Get a free quote."
+  },
+  "hero": {
+    "badge": "Hydronic freeze protection · CT MA RI NY",
+    "headlineLead": "Your heating system,",
+    "headlineAccent": "armored",
+    "headlineTail": "against the freeze.",
+    "sub": "One frozen loop can cost thousands in water damage. We add professional glycol antifreeze to baseboard, radiant, and hydronic systems across Connecticut and the surrounding states — so a power outage or a dead boiler never becomes a flood.",
+    "primaryCta": "Get a Free Quote",
+    "secondaryCta": "How It Works",
+    "image": "/assets/images/hero2.jpg",
+    "imageCaption": "Thermal cutaway of a home — heating loops glowing through the cold"
+  },
+  "confidence": [
+    { "icon": "leaf", "label": "Non-toxic propylene glycol" },
+    { "icon": "gauge", "label": "Refractometer-tested mix" },
+    { "icon": "badge-check", "label": "Licensed & insured" },
+    { "icon": "map-pin", "label": "Local to Connecticut" }
+  ],
+  "problem": {
+    "eyebrow": "The problem",
+    "title": "Hot water heat is comfortable and efficient — right up until the heat goes out.",
+    "body": [
+      "A power outage, a failed boiler, a tripped breaker, an empty house in January. That's all it takes. The water in your baseboard and radiant lines freezes, expands, and splits the pipe. You find out when the thaw comes and water is running through the ceiling.",
+      "Glycol antifreeze is the fix. Mixed in at the right concentration, it keeps the fluid from freezing even when the heat is off for days — the difference between coming home to a warm house and coming home to a flood."
+    ],
+    "image": "/assets/images/burst-pipe.jpg",
+    "imageCaption": "Burst copper pipe, ice at the split, ceiling stain"
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "Freeze protection that holds the line.",
+    "items": [
+      { "icon": "droplets", "title": "Glycol Installation & Charging", "body": "We add the right glycol mix to your existing water-filled system so it can ride out a cold snap without freezing." },
+      { "icon": "filter", "title": "Flush & Fill", "body": "We drain out old fluid, sludge, and corrosion, then refill with fresh glycol and a proper inhibitor package." },
+      { "icon": "gauge", "title": "Concentration Testing & Top-Off", "body": "Glycol breaks down over time. We test your levels, check the pH, and top off so your protection stays where it should be." },
+      { "icon": "calendar-check", "title": "Seasonal Maintenance", "body": "Annual inspections that catch problems before winter does. Built for vacation homes, rentals, and anyone who'd rather not think about it." }
+    ],
+    "ctaLabel": "See All Services"
+  },
+  "why": {
+    "eyebrow": "Why Baseboard Armor",
+    "title": "Done right, by people who do only this.",
+    "items": [
+      { "icon": "shield-check", "title": "Non-toxic by default", "body": "Food-grade-safe propylene glycol — never the toxic automotive stuff. The correct choice for any system near potable water." },
+      { "icon": "gauge", "title": "We test, we don't guess", "body": "Every job gets measured with a refractometer, so your concentration is dialed in for real freeze protection — not a rough pour." },
+      { "icon": "flame", "title": "We know hydronic heat", "body": "Baseboard, radiant floor, panel radiators, snowmelt. If it circulates hot water, we work on it." },
+      { "icon": "map-pin", "title": "Licensed, insured & local", "body": "We're based here and we service the region ourselves. No call centers. No subcontractor roulette." }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "What customers say",
+    "title": "Trusted across the shoreline and beyond.",
+    "note": "Placeholder — wire to live Google reviews on launch.",
+    "items": [
+      { "stars": 5, "quote": "Closed up the lake house for winter with total peace of mind. They tested everything and walked me through it.", "by": "Property owner, Old Saybrook CT" },
+      { "stars": 5, "quote": "Straight quote, no upsell, showed up when they said. The refractometer reading sold me — they actually verify it.", "by": "Landlord, Mystic CT" },
+      { "stars": 5, "quote": "Our boiler died over a cold snap and the glycol did exactly what it was supposed to. No burst pipes.", "by": "Homeowner, Western MA" }
+    ]
+  },
+  "finalCta": {
+    "eyebrow": "The last line of defense",
+    "title": "Don't wait for the burst.",
+    "sub": "The cheapest time to protect your system is before anything goes wrong. Get a free quote and find out exactly what your property needs.",
+    "reversalTitle": "No pressure, no upsell.",
+    "reversalBody": "Just a straight answer on what your system needs — verified mix or we make it right."
+  }
+}

@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Media from '../components/Media.astro';
+import data from '../data/service-area.json';
+const { hero, states, mapImage, mapCaption, note, ctaLabel, seo } = data;
+---
+<Base title={seo.title} description={seo.description}>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">{hero.eyebrow}</span>
+      <h1 class="h-lg">{hero.title}</h1>
+      <p>{hero.intro}</p>
+    </div>
+  </section>
+
+  <section class="section section--white">
+    <div class="container split">
+      <div class="reveal">
+        <div class="area__states" style="margin-top:0">
+          {states.map((s) => (
+            <div class="area__state">
+              <i data-lucide="map-pin" aria-hidden="true" style="color:var(--steel-500)"></i>
+              <div><strong style="color:var(--navy-800)">{s.name}</strong><span style="color:var(--slate-500)">{s.blurb}</span></div>
+            </div>
+          ))}
+        </div>
+        <p style="margin-top:24px">{note}</p>
+        <a class="btn btn--primary" href="/#quote">{ctaLabel} <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+      </div>
+      <Media src={mapImage} caption={mapCaption} variant="wide" style="aspect-ratio:4/3" />
+    </div>
+  </section>
+
+  <CtaBand />
+</Base>

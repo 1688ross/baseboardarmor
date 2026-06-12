@@ -1,0 +1,31 @@
+---
+import global from '../data/global.json';
+const { contact, states, brand } = global;
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <img src="/assets/logo/baseboard-armor-lockup-h-light.png" alt={brand.name} width="220" height="73" />
+      <p class="footer__tag">{brand.tagline}</p>
+    </div>
+
+    <div class="footer__col">
+      <span class="eyebrow">Contact</span>
+      <a href={contact.phoneHref} class="mono"><i data-lucide="phone" aria-hidden="true"></i>{contact.phone}</a>
+      <a href={`mailto:${contact.email}`}><i data-lucide="mail" aria-hidden="true"></i>{contact.email}</a>
+      <a href={`https://${contact.website}`}><i data-lucide="globe" aria-hidden="true"></i>{contact.website}</a>
+    </div>
+
+    <div class="footer__col">
+      <span class="eyebrow">Service area</span>
+      <p style="display:block">{states.join(' · ')}</p>
+    </div>
+  </div>
+  <div class="footer__bar">
+    <div class="container">
+      <span>&copy; {year} {brand.name}. Keeping homes warm &amp; safe.</span>
+      <span>Licensed &amp; insured · CT MA RI NY</span>
+    </div>
+  </div>
+</footer>

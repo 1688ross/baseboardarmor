@@ -1,0 +1,11 @@
+---
+import global from '../data/global.json';
+const { banner } = global;
+---
+{banner.enabled && (
+  <div class="banner" data-banner>
+    <i data-lucide="snowflake" aria-hidden="true"></i>
+    <span>{banner.text}</span>
+    <button type="button" data-banner-close aria-label="Dismiss announcement">&times;</button>
+  </div>
+)}

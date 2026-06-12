@@ -1,0 +1,13 @@
+---
+const { items } = Astro.props;
+---
+<div class="confidence">
+  <div class="container confidence__row">
+    {items.map((it) => (
+      <div class="confidence__item">
+        <i data-lucide={it.icon} aria-hidden="true"></i>
+        <span>{it.label}</span>
+      </div>
+    ))}
+  </div>
+</div>

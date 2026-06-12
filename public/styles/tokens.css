@@ -1,0 +1,90 @@
+/* ============================================================
+   Baseboard Armor — design tokens (baked in for the standalone
+   site). Mirrors the Baseboard Armor Design System.
+   ============================================================ */
+
+:root {
+  /* Navy / armor */
+  --navy-950: #081A2C;
+  --navy-900: #0B2138;
+  --navy-800: #0E2C49;
+  --navy-700: #103A5E;
+  --navy-600: #16496F;
+
+  /* Steel / ice */
+  --steel-700: #235A86;
+  --steel-600: #2C6A9E;
+  --steel-500: #3B7DB1;
+  --steel-400: #5E9AC7;
+  --steel-300: #8FBBDB;
+  --ice-200: #C7DEEE;
+  --ice-100: #E4F0F8;
+  --ice-50:  #F1F7FC;
+
+  /* Flame */
+  --flame-700: #C75F12;
+  --flame-600: #E2701A;
+  --flame-500: #F0852F;
+  --flame-400: #F79B4E;
+  --ember-100: #FCEEDF;
+
+  /* Neutrals */
+  --ink-900:  #11202C;
+  --slate-700:#34495A;
+  --slate-600:#4A5A68;
+  --slate-500:#647686;
+  --slate-400:#8A9AA8;
+  --slate-300:#B4C1CC;
+  --line-200: #DCE4EA;
+  --line-100: #EAF0F4;
+  --paper-50: #F6F9FB;
+  --white:    #FFFFFF;
+
+  /* Semantic */
+  --freeze:   #2E86C1;  --freeze-bg:#E6F1F9;
+  --danger:   #C0392B;  --danger-bg:#FBEAE8;
+  --success:  #2E8B6F;  --success-bg:#E4F3EE;
+  --warning:  #E2701A;  --warning-bg:#FCEEDF;
+
+  /* Aliases */
+  --text-strong: var(--navy-900);
+  --text-body:   var(--slate-700);
+  --text-muted:  var(--slate-500);
+  --brand-primary: var(--flame-500);
+  --brand-primary-hover: var(--flame-600);
+  --brand-secondary: var(--navy-700);
+  --accent-steel: var(--steel-500);
+
+  /* Type */
+  --font-display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-body:    'Archivo', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono:    'IBM Plex Mono', ui-monospace, Menlo, monospace;
+
+  /* Radii / borders */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Shadows (cool navy tint) */
+  --shadow-sm: 0 1px 3px rgba(11,33,56,.08), 0 1px 2px rgba(11,33,56,.06);
+  --shadow-md: 0 4px 14px rgba(11,33,56,.10), 0 2px 4px rgba(11,33,56,.06);
+  --shadow-lg: 0 14px 34px rgba(11,33,56,.14), 0 4px 10px rgba(11,33,56,.08);
+  --shadow-xl: 0 28px 60px rgba(8,26,44,.22);
+  --glow-flame: 0 8px 24px rgba(226,112,26,.35);
+  --ring-focus: 0 0 0 3px rgba(94,154,199,.45);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16,0.84,0.44,1);
+  --dur-base: 200ms;
+
+  /* Signature surfaces */
+  --grad-armor: linear-gradient(160deg, var(--navy-800) 0%, var(--navy-950) 100%);
+  --grad-flame: linear-gradient(135deg, var(--flame-500) 0%, var(--flame-600) 100%);
+  --grad-steel: linear-gradient(135deg, var(--steel-500) 0%, var(--steel-700) 100%);
+  --frost-wash: radial-gradient(1200px 400px at 70% -10%, rgba(143,187,219,.16), transparent 60%);
+
+  /* Layout */
+  --container: 1180px;
+  --container-narrow: 760px;
+}

@@ -1,0 +1,10 @@
+---
+const { src, caption, variant = 'wide', style } = Astro.props;
+const cls = variant === 'tall' ? 'media media--tall' : 'media media--wide';
+// Real <img> renders the photo; the armor gradient shows through as fallback if src is missing.
+const bg = src ? `--img:url('${src}')` : '';
+---
+<div class={cls} style={[bg, style].filter(Boolean).join(';')}>
+  {src && <img class="media__img" src={src} alt={caption || ''} loading="lazy" decoding="async" />}
+  <div class="media__glow"></div>
+</div>

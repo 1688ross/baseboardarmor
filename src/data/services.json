@@ -1,0 +1,43 @@
+{
+  "seo": {
+    "title": "Glycol Antifreeze Installation & Maintenance | Baseboard Armor",
+    "description": "Glycol charging, flush and fill, concentration testing, and seasonal maintenance for hydronic heating systems. Freeze protection done right."
+  },
+  "hero": {
+    "eyebrow": "Services",
+    "title": "Freeze protection that actually holds the line.",
+    "intro": "Glycol is only as good as the install. Too little and your system still freezes. Too much and you lose heat transfer and pay for fluid you don't need. We get the mix right and keep it right. Here's everything we do."
+  },
+  "items": [
+    {
+      "title": "Glycol Installation & Charging",
+      "body": "If your system runs on plain water, it freezes the moment the heat stops. We fix that. We calculate your system volume, drain what's needed, and charge it with a precise propylene glycol mix — typically 30 to 50 percent, depending on how much protection your situation calls for. The result: a system that holds its heat in normal use and survives a deep freeze when it has to.",
+      "best": "Vacation homes, additions and garages on their own zones, slab and radiant heat, and any property that sits empty in winter."
+    },
+    {
+      "title": "Flush & Fill",
+      "body": "Over the years, heating loops collect sludge, scale, and rust. That gunk kills efficiency and eats away at your boiler and pumps. We power-flush the system clean, then refill with fresh glycol and a corrosion inhibitor package that protects the metal from the inside.",
+      "best": "Older systems, systems that were never maintained, and anyone converting from water to glycol for the first time."
+    },
+    {
+      "title": "Concentration Testing & Top-Off",
+      "body": "Glycol isn't fill-it-and-forget-it. The freeze protection weakens over time and the corrosion inhibitors get used up. We test the concentration with a refractometer, check the pH, and top off or recharge so you stay protected. Most systems want a check every year or two.",
+      "best": "Anyone who already has glycol in their system and wants to keep it working."
+    },
+    {
+      "title": "Seasonal Maintenance & Inspection",
+      "body": "The smart play is catching issues in the fall, not in the middle of a January storm. We inspect the system, verify your glycol levels, check expansion tanks and air elimination, and flag anything that could leave you exposed. One visit, total peace of mind.",
+      "best": "Rental property managers, second-home owners, snowbirds, and anyone who wants it handled."
+    },
+    {
+      "title": "Emergency & Pre-Winter Scheduling",
+      "body": "Heading out of town? Closing up a property for the season? Had a near miss last winter? Call us. We prioritize freeze-risk jobs and can get a property protected before you leave.",
+      "best": "Anyone with a hard deadline or a property going dark for the season."
+    }
+  ],
+  "closer": {
+    "title": "Not sure what you need?",
+    "body": "Tell us about your property and we'll tell you straight. No upsell, no pressure.",
+    "ctaLabel": "Get a Free Quote"
+  }
+}
